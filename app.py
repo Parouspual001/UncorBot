@@ -1,7 +1,7 @@
 """
 ShopI Checker — Telegram Bot
 Admin ID : 8233015284
-Token    : TELEGRAM_BOT_TOKEN env var
+Token    : 8997379388:AAG9rcSes33c5I1q1ByZH1BA9eXAwl1vTMc env var
 """
 
 from __future__ import annotations
