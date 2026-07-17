@@ -25,8 +25,8 @@ from hit import bin_lookup, parse_co_card, run_hit_check, parse_proxy_format
 from proxy_checker import check_proxy, check_proxies_bulk, format_bulk_results, country_flag, ms_bar
 
 # ── Config ───────────────────────────────────────────────────────────────────
-BOT_TOKEN        = os.environ["8997379388:AAG9rcSes33c5I1q1ByZH1BA9eXAwl1vTMc"]
-NOTIFY_BOT_TOKEN = os.environ.get("8997379388:AAG9rcSes33c5I1q1ByZH1BA9eXAwl1vTMc", "")
+BOT_TOKEN        = os.environ["TELEGRAM_BOT_TOKEN"]
+NOTIFY_BOT_TOKEN = os.environ.get("NOTIFY_BOT_TOKEN", "")
 ADMIN_ID         = 8233015284
 NOTIFY_CHAT_ID   = ADMIN_ID        # full private notify → admin
 GROUP_CHAT_ID    = -1003917642749  # clean public notify → group 1
